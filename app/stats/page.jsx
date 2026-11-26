@@ -53,7 +53,7 @@ export default function Stats() {
       </div>
       <p className="meta" style={{ marginTop: -4 }}>
         Ảnh “tập mới tuần này” để đăng mạng xã hội:{' '}
-        <a href="/weekly-image" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>
+        <a href="/weekly.png" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>
           mở / tải ảnh
         </a>
       </p>

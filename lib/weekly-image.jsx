@@ -101,6 +101,8 @@ export async function weeklyImage(rows) {
     {
       width: 1080,
       height: 1350,
+      // next/og defaults to a one-year immutable cache; this picture changes every day
+      headers: { 'Cache-Control': 'public, max-age=0, s-maxage=900, must-revalidate' },
       fonts: [
         { name: 'Inter', data: medium, weight: 500, style: 'normal' },
         { name: 'Inter', data: heavy, weight: 800, style: 'normal' },
